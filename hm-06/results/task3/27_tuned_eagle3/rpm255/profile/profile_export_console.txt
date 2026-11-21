@@ -1,0 +1,112 @@
+
+
+                                            NVIDIA AIPerf | LLM Metrics: Effective                                            
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃                                    Metric ┃       avg ┃    min ┃       max ┃       p99 ┃       p90 ┃       p50 ┃       std ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━┩
+│          Effective Concurrency (requests) │     40.18 │   0.00 │     58.00 │     56.00 │     50.00 │     41.00 │      8.92 │
+│  Effective Decode Throughput (tokens/sec) │  1,734.25 │   0.00 │  3,493.97 │  3,135.48 │  2,795.39 │  2,206.70 │    969.11 │
+│ Effective Prefill Throughput (tokens/sec) │  4,271.69 │   0.00 │ 20,199.90 │ 15,086.96 │ 10,629.55 │  3,129.55 │  4,438.74 │
+│   Effective Decode Concurrency (requests) │     39.23 │   0.00 │     58.00 │     55.00 │     49.00 │     40.00 │      8.79 │
+│  Effective Prefill Concurrency (requests) │      0.96 │   0.00 │      6.00 │      5.00 │      2.00 │      1.00 │      1.02 │
+│   Effective Total Throughput (tokens/sec) │  6,005.94 │   0.00 │ 21,911.15 │ 16,564.13 │ 12,254.32 │  4,924.47 │  4,405.57 │
+│      Effective Decode Throughput Per User │     45.61 │   0.00 │    175.26 │     99.94 │     70.05 │     56.97 │     25.65 │
+│                         (tokens/sec/user) │           │        │           │           │           │           │           │
+│     Effective Prefill Throughput Per User │  3,026.01 │   0.00 │ 12,091.38 │  9,180.74 │  7,513.12 │  2,605.53 │  2,959.79 │
+│                         (tokens/sec/user) │           │        │           │           │           │           │           │
+│                 Tokens In Flight (tokens) │ 55,955.53 │   0.00 │ 90,385.59 │ 86,304.30 │ 78,336.90 │ 57,437.02 │ 16,341.21 │
+│         Effective Latency (CO-aware) (ms) │  9,698.25 │ 124.45 │ 25,820.68 │ 22,566.29 │ 15,808.25 │  9,906.70 │  4,778.00 │
+└───────────────────────────────────────────┴───────────┴────────┴───────────┴───────────┴───────────┴───────────┴───────────┘
+                                          NVIDIA AIPerf | LLM Metrics: Active                                           
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━┓
+┃                                 Metric ┃      avg ┃    min ┃       max ┃       p99 ┃       p90 ┃      p50 ┃      std ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━┩
+│  Active Decode Throughput (tokens/sec) │ 1,735.83 │   0.00 │  3,493.97 │  3,135.48 │  2,795.59 │ 2,207.65 │   968.14 │
+│ Active Prefill Throughput (tokens/sec) │ 6,652.55 │ 243.90 │ 20,199.90 │ 15,462.75 │ 11,915.97 │ 6,781.92 │ 3,852.91 │
+│      Active Decode Throughput Per User │    45.65 │   0.00 │    175.26 │     99.94 │     70.07 │    57.00 │    25.62 │
+│                      (tokens/sec/user) │          │        │           │           │           │          │          │
+│     Active Prefill Throughput Per User │ 4,712.58 │ 243.90 │ 12,091.38 │  9,549.25 │  8,202.83 │ 4,639.52 │ 2,386.40 │
+│                      (tokens/sec/user) │          │        │           │           │           │          │          │
+│   Active Total Throughput (tokens/sec) │ 6,010.63 │  52.35 │ 21,911.15 │ 16,564.13 │ 12,254.32 │ 4,953.57 │ 4,404.10 │
+└────────────────────────────────────────┴──────────┴────────┴───────────┴───────────┴───────────┴──────────┴──────────┘
+                                          NVIDIA AIPerf | LLM Metrics: Usage                                          
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━┓
+┃                                 Metric ┃          avg ┃   min ┃      max ┃      p99 ┃      p90 ┃    p50 ┃      std ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━┩
+│           Usage Prompt Tokens (tokens) │     1,062.56 │ 64.00 │ 8,069.00 │ 6,969.00 │ 3,368.50 │ 489.50 │ 1,458.43 │
+│       Usage Completion Tokens (tokens) │       419.89 │  3.00 │   512.00 │   512.00 │   512.00 │ 512.00 │   155.33 │
+│            Usage Total Tokens (tokens) │     1,482.46 │ 68.00 │ 8,581.00 │ 7,481.00 │ 3,859.50 │ 933.00 │ 1,493.98 │
+│     Total Usage Prompt Tokens (tokens) │ 1,353,707.00 │   N/A │      N/A │      N/A │      N/A │    N/A │      N/A │
+│ Total Usage Completion Tokens (tokens) │   534,945.00 │   N/A │      N/A │      N/A │      N/A │    N/A │      N/A │
+│      Total Usage Total Tokens (tokens) │ 1,888,652.00 │   N/A │      N/A │      N/A │      N/A │    N/A │      N/A │
+└────────────────────────────────────────┴──────────────┴───────┴──────────┴──────────┴──────────┴────────┴──────────┘
+                                                  NVIDIA AIPerf | LLM Metrics                                                  
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━┓
+┃                                        Metric ┃      avg ┃    min ┃       max ┃       p99 ┃       p90 ┃      p50 ┃      std ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━┩
+│                      Time to First Token (ms) │   230.67 │  40.58 │  1,347.78 │  1,073.73 │    487.09 │   138.55 │   214.23 │
+│                     Time to Second Token (ms) │    39.41 │  14.27 │    174.84 │    164.27 │     43.28 │    31.25 │    30.26 │
+│               Time to First Output Token (ms) │   230.67 │  40.58 │  1,347.78 │  1,073.73 │    487.09 │   138.55 │   214.23 │
+│                          Request Latency (ms) │ 9,692.32 │ 123.80 │ 25,820.10 │ 22,565.15 │ 15,735.37 │ 9,906.10 │ 4,780.74 │
+│                          Decode Duration (ms) │ 9,461.66 │  29.82 │ 25,675.35 │ 22,305.34 │ 15,438.11 │ 9,637.85 │ 4,740.08 │
+│                      Inter Token Latency (ms) │    22.78 │   8.69 │     50.25 │     45.76 │     35.91 │    20.84 │     7.85 │
+│              Output Token Throughput Per User │    48.54 │  19.90 │    115.09 │     94.04 │     65.77 │    47.98 │    14.84 │
+│                             (tokens/sec/user) │          │        │           │           │           │          │          │
+│ E2E Output Token Throughput (tokens/sec/user) │    46.87 │  15.21 │    111.42 │     89.29 │     63.18 │    46.52 │    14.04 │
+│               Output Sequence Length (tokens) │   419.54 │   2.00 │    516.00 │    512.00 │    512.00 │   512.00 │   155.71 │
+│                Input Sequence Length (tokens) │ 1,030.92 │  43.00 │  8,057.00 │  6,937.00 │  3,300.70 │   469.50 │ 1,440.62 │
+│          Output Token Throughput (tokens/sec) │ 1,738.39 │    N/A │       N/A │       N/A │       N/A │      N/A │      N/A │
+│           Input Token Throughput (tokens/sec) │ 4,271.69 │    N/A │       N/A │       N/A │       N/A │      N/A │      N/A │
+│             Request Throughput (requests/sec) │     4.14 │    N/A │       N/A │       N/A │       N/A │      N/A │      N/A │
+│          Completed Requests (Success + Error) │ 1,274.00 │    N/A │       N/A │       N/A │       N/A │      N/A │      N/A │
+│                                    (requests) │          │        │           │           │           │          │          │
+│                        Request Error Rate (%) │     0.00 │    N/A │       N/A │       N/A │       N/A │      N/A │      N/A │
+│                      Request Count (requests) │ 1,274.00 │    N/A │       N/A │       N/A │       N/A │      N/A │      N/A │
+└───────────────────────────────────────────────┴──────────┴────────┴───────────┴───────────┴───────────┴──────────┴──────────┘
+
+Token usage is reported but no prompt-cache read tokens were seen (usage.prompt_tokens_details.cached_tokens absent). If your server uses 
+prefix/KV caching, enable cache reporting so AIPerf can populate the prompt-cache metrics: vLLM --enable-prompt-tokens-details, SGLang 
+--enable-cache-report (TRT-LLM reports it by default).
+
+
+╭──────────────────────────────────────────── GPU Telemetry Platform ─────────────────────────────────────────────╮
+│  Platform: unknown                                                                                              │
+│  Metric semantics are platform-specific; cross-platform comparisons require workload and collector validation.  │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+
+No GPU telemetry data collected during the benchmarking run.
+
+╭──────────────────────────────────── Token Count Discrepancy Warning ─────────────────────────────────────╮
+│  354 of 1,274 requests (27.8%) show a difference exceeding 10% between:                                  │
+│    - API-reported usage tokens (from 'usage' field)                                                      │
+│    - Client-computed token counts (from tokenization)                                                    │
+│                                                                                                          │
+│  Possible Causes:                                                                                        │
+│    - Different tokenization methods (API vs client)                                                      │
+│    - API special tokens or preprocessing                                                                 │
+│                                                                                                          │
+│  Investigation Steps:                                                                                    │
+│    1. Review profile_export.jsonl for per-request usage_*_diff_pct values                                │
+│    2. Verify client tokenizer matches the model's tokenizer                                              │
+│    3. Use server token counts: --use-server-token-count (disables client tokenization and diff metrics)  │
+│    4. Adjust threshold: AIPERF_METRICS_USAGE_PCT_DIFF_THRESHOLD=10                                       │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭──────────────────────────────── Output Sequence Length Mismatch Warning ────────────────────────────────╮
+│  404 of 1,274 requests (31.7%) have output length differing from requested by more than the threshold.  │
+│  Threshold (tokens): min(requested x 5%, 50)                                                            │
+│  Average mismatch: -18.1%                                                                               │
+│                                                                                                         │
+│  Why: Server hit EOS token before reaching requested output length.                                     │
+│                                                                                                         │
+│  Fix Options:                                                                                           │
+│    - --extra-inputs ignore_eos:true - Generate until max_tokens (vLLM, TensorRT-LLM)                    │
+│    - --extra-inputs min_tokens:<N> - Set minimum output length (vLLM, TensorRT-LLM, SGLang)             │
+│    - --use-server-token-count - Use server-reported token counts if tokenizer mismatch suspected        │
+│                                                                                                         │
+│  Diagnostics:                                                                                           │
+│    - Review profile_export.jsonl -> osl_mismatch_diff_pct for per-request values                        │
+│    - Adjust: AIPERF_METRICS_OSL_MISMATCH_PCT_THRESHOLD=5                                                │
+│    - Adjust: AIPERF_METRICS_OSL_MISMATCH_MAX_TOKEN_THRESHOLD=50                                         │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────╯

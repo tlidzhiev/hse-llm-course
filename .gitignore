@@ -1,0 +1,5 @@
+.DS_Store
+hm-06/queues/
+hm-06/results/**/profile_export.jsonl
+hm-06/results/**/outputs.json
+hm-06/results/**/server_metrics*
