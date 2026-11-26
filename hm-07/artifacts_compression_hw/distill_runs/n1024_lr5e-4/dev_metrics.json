@@ -1,0 +1,23 @@
+{
+  "run": "student_n1024_lr5e-4",
+  "path": "artifacts_compression_hw/distill_runs/n1024_lr5e-4/model",
+  "name": "n1024_lr5e-4",
+  "n_samples": 1024,
+  "mode": "lora",
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "learning_rate": 0.0005,
+  "num_epochs": 2,
+  "batch_size": 4,
+  "grad_accum": 4,
+  "warmup_steps": 0.05,
+  "weight_decay": 0.0,
+  "train_loss": 0.14490451104938984,
+  "quality": 0.6327649456521739,
+  "intent_accuracy": 0.8203125,
+  "slot_micro_f1": 0.44521739130434784,
+  "frame_exact_match": 0.359375,
+  "valid_json_rate": 1.0,
+  "n": 256
+}

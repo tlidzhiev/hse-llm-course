@@ -1,0 +1,23 @@
+run,path,method,calibration,quality,intent_accuracy,slot_micro_f1,frame_exact_match,valid_json_rate,n
+baseline,artifacts_compression_hw/baseline,dense,,0.2824172794117647,0.3671875,0.1976470588235294,0.10546875,0.515625,256
+teacher,Qwen/Qwen3-32B,dense (teacher),,0.5790655206502636,0.7890625,0.36906854130052724,0.3125,0.98046875,256
+awq_w4g128_asym,artifacts_compression_hw/quantized/awq_w4g128_asym,awq,massive,0.24622429305912596,0.3125,0.17994858611825193,0.08984375,0.42578125,256
+awq_w4g128_massive,artifacts_compression_hw/quantized/awq_w4g128_massive,awq,massive,0.3706025680693069,0.52734375,0.21386138613861386,0.1328125,0.76171875,256
+awq_w4g128_wikitext,artifacts_compression_hw/quantized/awq_w4g128_wikitext,awq,wikitext,0.40527167792792795,0.5546875,0.25585585585585585,0.125,0.8125,256
+gptq_w3g128,artifacts_compression_hw/quantized/gptq_w3g128,gptq,massive,0.2787658410138249,0.359375,0.19815668202764977,0.08984375,0.484375,256
+gptq_w3g128_keep_down_proj,artifacts_compression_hw/quantized/gptq_w3g128_keep_down_proj,gptq,massive,0.3003353310502283,0.390625,0.2100456621004566,0.10546875,0.55078125,256
+gptq_w3g128_keep_first_last,artifacts_compression_hw/quantized/gptq_w3g128_keep_first_last,gptq,massive,0.23665201005025127,0.3125,0.16080402010050251,0.09765625,0.4140625,256
+gptq_w4_channel,artifacts_compression_hw/quantized/gptq_w4_channel,gptq,massive,0.31424197635135137,0.42578125,0.20270270270270271,0.140625,0.57421875,256
+gptq_w4g128_asym,artifacts_compression_hw/quantized/gptq_w4g128_asym,gptq,massive,0.2958894782110092,0.39453125,0.19724770642201836,0.109375,0.55078125,256
+gptq_w4g128_massive,artifacts_compression_hw/quantized/gptq_w4g128_massive,gptq,massive,0.27786941705336426,0.3515625,0.20417633410672853,0.08984375,0.5,256
+gptq_w4g128_n16,artifacts_compression_hw/quantized/gptq_w4g128_n16,gptq,massive,0.200687378875969,0.27734375,0.12403100775193798,0.07421875,0.38671875,256
+gptq_w4g128_n64,artifacts_compression_hw/quantized/gptq_w4g128_n64,gptq,massive,0.2836135969976905,0.359375,0.20785219399538107,0.09765625,0.51171875,256
+gptq_w4g128_wikitext,artifacts_compression_hw/quantized/gptq_w4g128_wikitext,gptq,wikitext,0.08017828525641026,0.08984375,0.07051282051282051,0.03515625,0.1484375,256
+gptq_w4g32,artifacts_compression_hw/quantized/gptq_w4g32,gptq,massive,0.2810122687947494,0.37109375,0.1909307875894988,0.1015625,0.49609375,256
+gptq_w8_channel,artifacts_compression_hw/quantized/gptq_w8_channel,gptq,massive,0.29854154909706543,0.3984375,0.1986455981941309,0.109375,0.55859375,256
+rtn_w3g128,artifacts_compression_hw/quantized/rtn_w3g128,rtn,,0.08283099756267409,0.12109375,0.04456824512534819,0.03515625,0.3359375,256
+rtn_w4g128,artifacts_compression_hw/quantized/rtn_w4g128,rtn,,0.17172960607940446,0.1796875,0.16377171215880892,0.0390625,0.3046875,256
+sq0.5_w8a8,artifacts_compression_hw/quantized/sq0.5_w8a8,smoothquant,massive,0.334242497246696,0.45703125,0.21145374449339208,0.1015625,0.6171875,256
+sq0.8_w8a8,artifacts_compression_hw/quantized/sq0.8_w8a8,smoothquant,massive,0.2837142231308411,0.39453125,0.17289719626168223,0.125,0.55078125,256
+w8a8_no_sq,artifacts_compression_hw/quantized/w8a8_no_sq,smoothquant,massive,0.4144857417992048,0.55859375,0.27037773359840955,0.16015625,0.7421875,256
+student_sft,artifacts_compression_hw/student_sft,distill (student_n1024_r64),,0.6332863951473137,0.8125,0.4540727902946274,0.34765625,1.0,256

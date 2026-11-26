@@ -1,0 +1,22 @@
+{
+  "name": "awq_w4g128_wikitext",
+  "method": "awq",
+  "calibration": "wikitext",
+  "n_calib": 256,
+  "bits": 4,
+  "group_size": 128,
+  "symmetric": true,
+  "act_bits": null,
+  "smoothing_strength": null,
+  "keep_bf16": [],
+  "run": "awq_w4g128_wikitext",
+  "path": "artifacts_compression_hw/quantized/awq_w4g128_wikitext",
+  "scheme": "W4A16-g128-sym",
+  "size_gb": 5.654482319951057,
+  "quality": 0.40527167792792795,
+  "intent_accuracy": 0.5546875,
+  "slot_micro_f1": 0.25585585585585585,
+  "frame_exact_match": 0.125,
+  "valid_json_rate": 0.8125,
+  "n": 256
+}

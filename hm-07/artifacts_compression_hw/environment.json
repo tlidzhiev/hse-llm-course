@@ -1,0 +1,11 @@
+{
+  "torch": "2.14.1+cu126",
+  "transformers": "5.21.0",
+  "datasets": "5.2.0",
+  "llmcompressor": "0.15.0",
+  "compressed-tensors": "0.20.1",
+  "numpy": "2.5.5",
+  "safetensors": "0.8.0",
+  "peft": "0.22.0",
+  "gpu": "NVIDIA A100-SXM4-80GB"
+}

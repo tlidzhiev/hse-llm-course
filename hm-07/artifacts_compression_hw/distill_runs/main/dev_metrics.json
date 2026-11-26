@@ -1,0 +1,23 @@
+{
+  "run": "student_main",
+  "path": "artifacts_compression_hw/student_sft",
+  "name": "main",
+  "n_samples": null,
+  "mode": "lora",
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "learning_rate": 0.0002,
+  "num_epochs": 2,
+  "batch_size": 4,
+  "grad_accum": 4,
+  "warmup_steps": 0.05,
+  "weight_decay": 0.0,
+  "train_loss": 0.11934194172242558,
+  "quality": 0.6120491226169844,
+  "intent_accuracy": 0.8046875,
+  "slot_micro_f1": 0.4194107452339688,
+  "frame_exact_match": 0.34765625,
+  "valid_json_rate": 0.99609375,
+  "n": 256
+}

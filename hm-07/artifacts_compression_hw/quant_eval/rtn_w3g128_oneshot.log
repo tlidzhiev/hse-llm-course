@@ -1,0 +1,6 @@
+2026-11-26 19:09:23.274 +03:00 | INFO     | llmcompressor.core.lifecycle:reset:71 - Compression lifecycle reset
+2026-11-26 19:09:23.279 +03:00 | INFO     | llmcompressor.recipe.recipe:from_modifiers:70 - Creating recipe from modifiers
+2026-11-26 19:09:23.323 +03:00 | INFO     | llmcompressor.core.lifecycle:initialize:110 - Compression lifecycle initialized for 1 modifiers
+2026-11-26 19:09:23.323 +03:00 | INFO     | llmcompressor.pipelines.independent.pipeline:IndependentPipeline:43 - Inferred `DataFreePipeline` for `QuantizationModifier`
+2026-11-26 19:09:25.880 +03:00 | INFO     | llmcompressor.core.lifecycle:finalize:144 - Compression lifecycle finalized for 1 modifiers
+2026-11-26 19:09:32.992 +03:00 | INFO     | llmcompressor.transformers.compression.compressed_tensors_utils:resave_config:379 - Resaved original config with patched fields to artifacts_compression_hw/quantized/rtn_w3g128/config.json

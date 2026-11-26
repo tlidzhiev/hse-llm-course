@@ -1,0 +1,22 @@
+{
+  "name": "rtn_w3g128",
+  "method": "rtn",
+  "calibration": null,
+  "n_calib": 256,
+  "bits": 3,
+  "group_size": 128,
+  "symmetric": true,
+  "act_bits": null,
+  "smoothing_strength": null,
+  "keep_bf16": [],
+  "run": "rtn_w3g128",
+  "path": "artifacts_compression_hw/quantized/rtn_w3g128",
+  "scheme": "W3A16-g128-sym",
+  "size_gb": 4.845888517796993,
+  "quality": 0.08283099756267409,
+  "intent_accuracy": 0.12109375,
+  "slot_micro_f1": 0.04456824512534819,
+  "frame_exact_match": 0.03515625,
+  "valid_json_rate": 0.3359375,
+  "n": 256
+}

@@ -1,0 +1,9 @@
+2026-11-26 18:49:42.697 +03:00 | INFO     | llmcompressor.core.lifecycle:reset:71 - Compression lifecycle reset
+2026-11-26 18:49:42.703 +03:00 | INFO     | llmcompressor.recipe.recipe:from_modifiers:70 - Creating recipe from modifiers
+2026-11-26 18:49:42.703 +03:00 | INFO     | llmcompressor.modifiers.transform.awq.base:on_initialize:178 - No AWQModifier.mappings provided, inferring from model...
+2026-11-26 18:49:43.511 +03:00 | INFO     | llmcompressor.core.lifecycle:initialize:110 - Compression lifecycle initialized for 2 modifiers
+2026-11-26 18:49:43.512 +03:00 | INFO     | llmcompressor.pipelines.independent.pipeline:IndependentPipeline:43 - Inferred `SequentialPipeline` for `AWQModifier`
+2026-11-26 18:49:44.080 +03:00 | WARNING  | llmcompressor.modifiers.transform.awq.base:_set_resolved_mappings:381 - 36 mappings were skipped due to incompatible shapes. Set logging to DEBUG to view full list.
+2026-11-26 18:58:00.800 +03:00 | INFO     | llmcompressor.pipelines.independent.pipeline:IndependentPipeline:43 - Inferred `DataFreePipeline` for `QuantizationModifier`
+2026-11-26 18:58:03.324 +03:00 | INFO     | llmcompressor.core.lifecycle:finalize:144 - Compression lifecycle finalized for 2 modifiers
+2026-11-26 18:58:11.073 +03:00 | INFO     | llmcompressor.transformers.compression.compressed_tensors_utils:resave_config:379 - Resaved original config with patched fields to artifacts_compression_hw/quantized/awq_w4g128_massive/config.json

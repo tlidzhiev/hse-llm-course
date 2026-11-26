@@ -1,0 +1,23 @@
+{
+  "run": "student_n1024_ep3",
+  "path": "artifacts_compression_hw/distill_runs/n1024_ep3/model",
+  "name": "n1024_ep3",
+  "n_samples": 1024,
+  "mode": "lora",
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "learning_rate": 0.0002,
+  "num_epochs": 3,
+  "batch_size": 4,
+  "grad_accum": 4,
+  "warmup_steps": 0.05,
+  "weight_decay": 0.0,
+  "train_loss": 0.11782603400448959,
+  "quality": 0.6185825892857143,
+  "intent_accuracy": 0.80859375,
+  "slot_micro_f1": 0.42857142857142855,
+  "frame_exact_match": 0.34765625,
+  "valid_json_rate": 1.0,
+  "n": 256
+}

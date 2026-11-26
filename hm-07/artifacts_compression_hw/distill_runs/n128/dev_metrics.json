@@ -1,0 +1,23 @@
+{
+  "run": "student_n128",
+  "path": "artifacts_compression_hw/distill_runs/n128/model",
+  "name": "n128",
+  "n_samples": 128,
+  "mode": "lora",
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "learning_rate": 0.0002,
+  "num_epochs": 2,
+  "batch_size": 4,
+  "grad_accum": 4,
+  "warmup_steps": 0.05,
+  "weight_decay": 0.0,
+  "train_loss": 0.26272881031036377,
+  "quality": 0.5650764627659575,
+  "intent_accuracy": 0.7578125,
+  "slot_micro_f1": 0.3723404255319149,
+  "frame_exact_match": 0.265625,
+  "valid_json_rate": 0.98046875,
+  "n": 256
+}

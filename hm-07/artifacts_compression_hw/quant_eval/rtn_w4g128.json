@@ -1,0 +1,22 @@
+{
+  "name": "rtn_w4g128",
+  "method": "rtn",
+  "calibration": null,
+  "n_calib": 256,
+  "bits": 4,
+  "group_size": 128,
+  "symmetric": true,
+  "act_bits": null,
+  "smoothing_strength": null,
+  "keep_bf16": [],
+  "run": "rtn_w4g128",
+  "path": "artifacts_compression_hw/quantized/rtn_w4g128",
+  "scheme": "W4A16-g128-sym",
+  "size_gb": 5.654482319951057,
+  "quality": 0.17172960607940446,
+  "intent_accuracy": 0.1796875,
+  "slot_micro_f1": 0.16377171215880892,
+  "frame_exact_match": 0.0390625,
+  "valid_json_rate": 0.3046875,
+  "n": 256
+}

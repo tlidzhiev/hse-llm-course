@@ -1,0 +1,22 @@
+{
+  "name": "awq_w4g128_asym",
+  "method": "awq",
+  "calibration": "massive",
+  "n_calib": 256,
+  "bits": 4,
+  "group_size": 128,
+  "symmetric": false,
+  "act_bits": null,
+  "smoothing_strength": null,
+  "keep_bf16": [],
+  "run": "awq_w4g128_asym",
+  "path": "artifacts_compression_hw/quantized/awq_w4g128_asym",
+  "scheme": "W4A16-g128-asym",
+  "size_gb": 5.679779693484306,
+  "quality": 0.24622429305912596,
+  "intent_accuracy": 0.3125,
+  "slot_micro_f1": 0.17994858611825193,
+  "frame_exact_match": 0.08984375,
+  "valid_json_rate": 0.42578125,
+  "n": 256
+}

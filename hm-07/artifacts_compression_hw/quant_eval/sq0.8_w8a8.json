@@ -1,0 +1,22 @@
+{
+  "name": "sq0.8_w8a8",
+  "method": "smoothquant",
+  "calibration": "massive",
+  "n_calib": 256,
+  "bits": 8,
+  "group_size": null,
+  "symmetric": true,
+  "act_bits": 8,
+  "smoothing_strength": 0.8,
+  "keep_bf16": [],
+  "run": "sq0.8_w8a8",
+  "path": "artifacts_compression_hw/quantized/sq0.8_w8a8",
+  "scheme": "W8A8-channel-sym",
+  "size_gb": 8.790363252162933,
+  "quality": 0.2837142231308411,
+  "intent_accuracy": 0.39453125,
+  "slot_micro_f1": 0.17289719626168223,
+  "frame_exact_match": 0.125,
+  "valid_json_rate": 0.55078125,
+  "n": 256
+}

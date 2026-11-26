@@ -1,0 +1,22 @@
+{
+  "name": "gptq_w4g32",
+  "method": "gptq",
+  "calibration": "massive",
+  "n_calib": 256,
+  "bits": 4,
+  "group_size": 32,
+  "symmetric": true,
+  "act_bits": null,
+  "smoothing_strength": null,
+  "keep_bf16": [],
+  "run": "gptq_w4g32",
+  "path": "artifacts_compression_hw/quantized/gptq_w4g32",
+  "scheme": "W4A16-g32-sym",
+  "size_gb": 5.957705207169056,
+  "quality": 0.2810122687947494,
+  "intent_accuracy": 0.37109375,
+  "slot_micro_f1": 0.1909307875894988,
+  "frame_exact_match": 0.1015625,
+  "valid_json_rate": 0.49609375,
+  "n": 256
+}

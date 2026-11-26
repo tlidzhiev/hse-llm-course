@@ -1,0 +1,22 @@
+{
+  "name": "w8a8_no_sq",
+  "method": "smoothquant",
+  "calibration": "massive",
+  "n_calib": 256,
+  "bits": 8,
+  "group_size": null,
+  "symmetric": true,
+  "act_bits": 8,
+  "smoothing_strength": null,
+  "keep_bf16": [],
+  "run": "w8a8_no_sq",
+  "path": "artifacts_compression_hw/quantized/w8a8_no_sq",
+  "scheme": "W8A8-channel-sym",
+  "size_gb": 8.790363252162933,
+  "quality": 0.4144857417992048,
+  "intent_accuracy": 0.55859375,
+  "slot_micro_f1": 0.27037773359840955,
+  "frame_exact_match": 0.16015625,
+  "valid_json_rate": 0.7421875,
+  "n": 256
+}

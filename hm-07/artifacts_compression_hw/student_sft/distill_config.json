@@ -1,0 +1,14 @@
+{
+  "name": "n1024_r64",
+  "n_samples": 1024,
+  "mode": "lora",
+  "lora_r": 64,
+  "lora_alpha": 128,
+  "lora_dropout": 0.05,
+  "learning_rate": 0.0002,
+  "num_epochs": 2,
+  "batch_size": 4,
+  "grad_accum": 4,
+  "warmup_steps": 0.05,
+  "weight_decay": 0.0
+}

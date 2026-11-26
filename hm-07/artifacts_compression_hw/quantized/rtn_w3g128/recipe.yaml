@@ -1,0 +1,15 @@
+default_stage:
+  default_modifiers:
+    QuantizationModifier:
+      config_groups:
+        group_0:
+          targets: [Linear]
+          weights: {num_bits: 3, type: int, symmetric: true, group_size: 128, strategy: group,
+            dynamic: false, observer: memoryless_minmax}
+          input_activations: null
+          output_activations: null
+          format: null
+      targets: [Linear]
+      ignore: [lm_head]
+      bypass_divisibility_checks: false
+      requires_calibration_data: false

@@ -1,0 +1,22 @@
+{
+  "name": "gptq_w4g128_n16",
+  "method": "gptq",
+  "calibration": "massive",
+  "n_calib": 16,
+  "bits": 4,
+  "group_size": 128,
+  "symmetric": true,
+  "act_bits": null,
+  "smoothing_strength": null,
+  "keep_bf16": [],
+  "run": "gptq_w4g128_n16",
+  "path": "artifacts_compression_hw/quantized/gptq_w4g128_n16",
+  "scheme": "W4A16-g128-sym",
+  "size_gb": 5.654482319951057,
+  "quality": 0.200687378875969,
+  "intent_accuracy": 0.27734375,
+  "slot_micro_f1": 0.12403100775193798,
+  "frame_exact_match": 0.07421875,
+  "valid_json_rate": 0.38671875,
+  "n": 256
+}
